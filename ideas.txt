@@ -1,0 +1,44 @@
+Game ideas
+==========
+
+Reflection: Top view, in a room with mirrors, trying to avoid some light
+bouncing on the walls.
+
+Absorb: ??
+
+You are not supposed to be here: Bank robbery, you try to avoid guards to get to
+the treasure.
+
+Playing with fire: Juggling simulation with fire balls.
+
+Tiny creatures: Lots of ants coming from everywhere attacking your central
+piece, you have to click on a bunch of points to create shockwaves to destroy
+them.
+
+Under pressure: We're inside a submarine that is about to implode and we need to
+repare it and move it back to the surface.
+
+Mutation: A bunch of plants can be planted, and they can mutate to give you
+more/different plants.
+
+Side effects: ??
+
+Salvage: ??
+
+Shelter: Meteor rain, you need to build a shelter to avoid being hit. Or maybe
+the meteor rain destroys the ground and you need to dig down as much as
+possible.
+
+Isolation: ??
+
+Pathways: Top view, the map is somehow "non Euclidian" and changes and reconnect
+with itself in various ways.
+
+Descend: Rogue-like, you need to descend to the bottom of the dungeon.
+
+Lost signal: The signal is moving away, you need to chase it. But you don’t see
+it, you only see better on your screen when you're close to it.
+
+Connections: ??
+
+Strange machines: 
